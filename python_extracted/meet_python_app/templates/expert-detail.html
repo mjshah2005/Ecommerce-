@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ worker.worker_name }} - Expert Detail{% endblock %}
+
+{% block content %}
+<div class="main" role="main">
+	<section class="page-content" style="padding: 40px 0;">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-4 text-center">
+					<img src="{{ url_for('static', filename='admin/uploads/' + worker.worker_photo) }}" class="img-responsive img-thumbnail" alt="{{ worker.worker_name }}" style="width: 100%; max-height: 350px; object-fit: cover;">
+				</div>
+				<div class="col-md-8">
+					<h2>{{ worker.worker_name }}</h2>
+					<p class="lead"><span class="label label-success">{{ worker.category_name }}</span></p>
+					<hr>
+					<table class="table table-striped">
+						<tr><th>Gender</th><td>{{ worker.gender }}</td></tr>
+						<tr><th>Location / Area</th><td>{{ worker.area_name }}</td></tr>
+						<tr><th>Email</th><td>{{ worker.worker_email }}</td></tr>
+						<tr><th>Phone Number</th><td>{{ worker.worker_mobileno }}</td></tr>
+						<tr><th>Price Rate</th><td><strong style="color: #28a745; font-size: 1.2rem;">₹{{ worker.worker_price }}</strong></td></tr>
+						<tr><th>About Expert</th><td>{{ worker.about_worker }}</td></tr>
+					</table>
+					
+					<form action="{{ url_for('book') }}" method="POST">
+						<input type="hidden" name="worker_id" value="{{ worker.worker_id }}">
+						<input type="hidden" name="worker_name" value="{{ worker.worker_name }}">
+						<input type="hidden" name="worker_price" value="{{ worker.worker_price }}">
+						<button type="submit" name="book_add" class="btn btn-lg btn-success"><i class="fa fa-calendar-check-o"></i> Proceed to Book</button>
+						<a href="{{ url_for('expert_list') }}" class="btn btn-lg btn-default">Back to List</a>
+					</form>
+				</div>
+			</div>
+		</div>
+	</section>
+</div>
+{% endblock %}

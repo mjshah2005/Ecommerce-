@@ -1,0 +1,72 @@
+{% extends 'admin/base.html' %}
+
+{% block title %}Add New Expert Worker{% endblock %}
+
+{% block content %}
+<h2><i class="fa fa-user-plus"></i> Add New Expert Worker</h2>
+<hr>
+
+<div class="row">
+	<div class="col-md-8">
+		<div class="card-box">
+			<form action="{{ url_for('admin_add_expert') }}" method="POST" enctype="multipart/form-data">
+				<div class="form-group">
+					<label>Worker Name <span class="text-danger">*</span></label>
+					<input type="text" name="worker_name" class="form-control" placeholder="Ramesh Sharma" required>
+				</div>
+				<div class="form-group">
+					<label>Email Address <span class="text-danger">*</span></label>
+					<input type="email" name="worker_email" class="form-control" placeholder="ramesh@gmail.com" required>
+				</div>
+				<div class="form-group">
+					<label>Password <span class="text-danger">*</span></label>
+					<input type="password" name="password" class="form-control" required>
+				</div>
+				<div class="form-group">
+					<label>Gender <span class="text-danger">*</span></label>
+					<select name="gender" class="form-control" required>
+						<option value="Male">Male</option>
+						<option value="Female">Female</option>
+					</select>
+				</div>
+				<div class="form-group">
+					<label>Mobile Number <span class="text-danger">*</span></label>
+					<input type="text" name="worker_mobileno" class="form-control" placeholder="9898123456" required>
+				</div>
+				<div class="form-group">
+					<label>Service Category <span class="text-danger">*</span></label>
+					<select name="category" class="form-control" required>
+						<option value="">-- Select Category --</option>
+						{% for c in categories %}
+						<option value="{{ c.category_id }}">{{ c.category_name }}</option>
+						{% endfor %}
+					</select>
+				</div>
+				<div class="form-group">
+					<label>Service Area <span class="text-danger">*</span></label>
+					<select name="area_id" class="form-control" required>
+						<option value="">-- Select Area --</option>
+						{% for a in areas %}
+						<option value="{{ a.area_id }}">{{ a.area_name }}</option>
+						{% endfor %}
+					</select>
+				</div>
+				<div class="form-group">
+					<label>Worker Price / Rate (₹) <span class="text-danger">*</span></label>
+					<input type="number" step="0.01" name="worker_price" class="form-control" value="1000.00" required>
+				</div>
+				<div class="form-group">
+					<label>Worker Photo</label>
+					<input type="file" name="worker_photo" class="form-control">
+				</div>
+				<div class="form-group">
+					<label>About Worker</label>
+					<textarea name="about_worker" class="form-control" rows="3"></textarea>
+				</div>
+				<button type="submit" class="btn btn-success btn-lg">Save Worker Profile</button>
+				<a href="{{ url_for('admin_expert') }}" class="btn btn-default btn-lg">Cancel</a>
+			</form>
+		</div>
+	</div>
+</div>
+{% endblock %}

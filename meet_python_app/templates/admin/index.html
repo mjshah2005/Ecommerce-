@@ -1,0 +1,53 @@
+{% extends 'admin/base.html' %}
+
+{% block title %}Admin Dashboard{% endblock %}
+
+{% block content %}
+<h2><i class="fa fa-dashboard"></i> Control Panel Overview</h2>
+<hr>
+
+<div class="row">
+	<div class="col-md-3 col-sm-6">
+		<div class="card-box bg-primary text-white" style="background: #337ab7; color: white;">
+			<h3>{{ total_users }}</h3>
+			<p>Total Registered Users</p>
+			<a href="{{ url_for('admin_user') }}" style="color: white; font-weight: bold;">View Users &rarr;</a>
+		</div>
+	</div>
+
+	<div class="col-md-3 col-sm-6">
+		<div class="card-box" style="background: #5cb85c; color: white;">
+			<h3>{{ total_workers }}</h3>
+			<p>Active Service Experts</p>
+			<a href="{{ url_for('admin_expert') }}" style="color: white; font-weight: bold;">View Experts &rarr;</a>
+		</div>
+	</div>
+
+	<div class="col-md-3 col-sm-6">
+		<div class="card-box" style="background: #f0ad4e; color: white;">
+			<h3>{{ total_bookings }}</h3>
+			<p>Total Service Bookings</p>
+			<a href="{{ url_for('admin_booking') }}" style="color: white; font-weight: bold;">View Bookings &rarr;</a>
+		</div>
+	</div>
+
+	<div class="col-md-3 col-sm-6">
+		<div class="card-box" style="background: #5bc0de; color: white;">
+			<h3>{{ total_categories }}</h3>
+			<p>Service Categories</p>
+			<a href="{{ url_for('admin_category') }}" style="color: white; font-weight: bold;">View Categories &rarr;</a>
+		</div>
+	</div>
+</div>
+
+<div class="row" style="margin-top: 30px;">
+	<div class="col-md-12">
+		<div class="card-box">
+			<h3>Quick Actions</h3>
+			<a href="{{ url_for('admin_add_expert') }}" class="btn btn-success"><i class="fa fa-user-plus"></i> Add New Expert Worker</a>
+			<a href="{{ url_for('admin_add_category') }}" class="btn btn-primary"><i class="fa fa-plus"></i> Add Category</a>
+			<a href="{{ url_for('admin_add_area') }}" class="btn btn-info"><i class="fa fa-map-marker"></i> Add Service Area</a>
+		</div>
+	</div>
+</div>
+{% endblock %}

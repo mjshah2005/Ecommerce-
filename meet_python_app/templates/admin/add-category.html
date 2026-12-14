@@ -1,0 +1,23 @@
+{% extends 'admin/base.html' %}
+
+{% block title %}Add Category{% endblock %}
+
+{% block content %}
+<h2><i class="fa fa-plus-circle"></i> Add New Category</h2>
+<hr>
+
+<div class="row">
+	<div class="col-md-6">
+		<div class="card-box">
+			<form action="{{ url_for('admin_add_category') }}" method="POST">
+				<div class="form-group">
+					<label>Category Name <span class="text-danger">*</span></label>
+					<input type="text" name="category_name" class="form-control" placeholder="e.g. Plumber, Electrician" required>
+				</div>
+				<button type="submit" class="btn btn-success">Save Category</button>
+				<a href="{{ url_for('admin_category') }}" class="btn btn-default">Cancel</a>
+			</form>
+		</div>
+	</div>
+</div>
+{% endblock %}

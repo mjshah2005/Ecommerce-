@@ -1,0 +1,6 @@
+{
+  "name": "BookMyWorker - On-Demand Services & Maintenance Platform",
+  "description": "Complete on-demand service worker booking platform with customer portal, worker directory, bookings, and administrative control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

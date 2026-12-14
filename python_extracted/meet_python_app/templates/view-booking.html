@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block title %}My Bookings - BookmyWorker{% endblock %}
+
+{% block content %}
+<div class="main" role="main">
+	<section class="page-content" style="padding: 40px 0;">
+		<div class="container">
+			<h2><i class="fa fa-list"></i> My Service Bookings</h2>
+			<hr>
+			{% if bookings %}
+			<div class="table-responsive">
+				<table class="table table-bordered table-striped">
+					<thead>
+						<tr class="bg-primary" style="color: white;">
+							<th>Booking ID</th>
+							<th>Worker Name</th>
+							<th>Booking Date</th>
+							<th>Details</th>
+							<th>Amount</th>
+							<th>Status</th>
+						</tr>
+					</thead>
+					<tbody>
+						{% for b in bookings %}
+						<tr>
+							<td>#{{ b.booking_id }}</td>
+							<td><strong>{{ b.worker_name }}</strong></td>
+							<td>{{ b.booking_date }}</td>
+							<td>{{ b.booking_details or 'N/A' }}</td>
+							<td>₹{{ b.booking_amount }}</td>
+							<td><span class="label label-success">Confirmed</span></td>
+						</tr>
+						{% endfor %}
+					</tbody>
+				</table>
+			</div>
+			{% else %}
+			<div class="alert alert-info">
+				You have no service bookings yet. <a href="{{ url_for('expert_list') }}">Find an expert to book now!</a>
+			</div>
+			{% endif %}
+		</div>
+	</section>
+</div>
+{% endblock %}

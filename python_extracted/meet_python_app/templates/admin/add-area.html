@@ -1,0 +1,23 @@
+{% extends 'admin/base.html' %}
+
+{% block title %}Add Area{% endblock %}
+
+{% block content %}
+<h2><i class="fa fa-map-marker"></i> Add Service Area</h2>
+<hr>
+
+<div class="row">
+	<div class="col-md-6">
+		<div class="card-box">
+			<form action="{{ url_for('admin_add_area') }}" method="POST">
+				<div class="form-group">
+					<label>Area Name <span class="text-danger">*</span></label>
+					<input type="text" name="area_name" class="form-control" placeholder="e.g. CG Road, Paldi" required>
+				</div>
+				<button type="submit" class="btn btn-success">Save Area</button>
+				<a href="{{ url_for('admin_area') }}" class="btn btn-default">Cancel</a>
+			</form>
+		</div>
+	</div>
+</div>
+{% endblock %}

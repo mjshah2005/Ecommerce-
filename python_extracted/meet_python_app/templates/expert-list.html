@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block title %}Experts List - BookmyWorker{% endblock %}
+
+{% block content %}
+<div class="main" role="main">
+	<section class="page-heading" style="background: #f5f5f5; padding: 20px 0;">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<h1>Available Service Experts</h1>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="page-content" style="padding: 40px 0;">
+		<div class="container">
+			<div class="row">
+				{% if workers %}
+					{% for worker in workers %}
+					<div class="col-md-3 col-sm-6" style="margin-bottom: 30px;">
+						<div class="thumbnail text-center" style="box-shadow: 0 4px 8px rgba(0,0,0,0.05); padding: 15px;">
+							<img src="{{ url_for('static', filename='admin/uploads/' + worker.worker_photo) }}" alt="{{ worker.worker_name }}" style="height: 220px; object-fit: cover; width: 100%; border-radius: 4px;">
+							<div class="caption">
+								<h3>{{ worker.worker_name }}</h3>
+								<p><span class="label label-primary">{{ worker.category_name }}</span></p>
+								<p><i class="fa fa-map-marker"></i> {{ worker.area_name }}</p>
+								<p><i class="fa fa-phone"></i> {{ worker.worker_mobileno }}</p>
+								<h4 style="color: #28a745;">₹{{ worker.worker_price }}</h4>
+								<a href="{{ url_for('expert_detail', worker_id=worker.worker_id) }}" class="btn btn-primary btn-block">Book Expert</a>
+							</div>
+						</div>
+					</div>
+					{% endfor %}
+				{% else %}
+					<div class="col-md-12 text-center" style="padding: 50px 0;">
+						<h3>No experts found matching your criteria.</h3>
+						<a href="{{ url_for('expert_list') }}" class="btn btn-default">View All Experts</a>
+					</div>
+				{% endif %}
+			</div>
+		</div>
+	</section>
+</div>
+{% endblock %}

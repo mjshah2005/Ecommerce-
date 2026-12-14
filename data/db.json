@@ -1,0 +1,464 @@
+{
+  "tbl_admin": [
+    {
+      "admin_id": 1,
+      "admin_name": "Administrator",
+      "email": "admin@gmail.com",
+      "password": "123"
+    }
+  ],
+  "tbl_area": [
+    {
+      "area_id": 1,
+      "area_name": "Vijay Cross Roads"
+    },
+    {
+      "area_id": 2,
+      "area_name": "Ankur Road"
+    },
+    {
+      "area_id": 3,
+      "area_name": "Commerce Six Road"
+    },
+    {
+      "area_id": 4,
+      "area_name": "CG Road"
+    },
+    {
+      "area_id": 5,
+      "area_name": "Ashram Road"
+    },
+    {
+      "area_id": 6,
+      "area_name": "Vadaj"
+    },
+    {
+      "area_id": 7,
+      "area_name": "Old Vadaj"
+    },
+    {
+      "area_id": 8,
+      "area_name": "Maninagar"
+    },
+    {
+      "area_id": 9,
+      "area_name": "Mithakali Cross Road"
+    },
+    {
+      "area_id": 10,
+      "area_name": "Vastral"
+    },
+    {
+      "area_id": 11,
+      "area_name": "Vatva"
+    },
+    {
+      "area_id": 12,
+      "area_name": "Kalupur"
+    },
+    {
+      "area_id": 13,
+      "area_name": "Paldi"
+    },
+    {
+      "area_id": 14,
+      "area_name": "Darpan Circle"
+    },
+    {
+      "area_id": 15,
+      "area_name": "MJ Library"
+    },
+    {
+      "area_id": 16,
+      "area_name": "Nehrunagar"
+    },
+    {
+      "area_id": 17,
+      "area_name": "Iskcon"
+    },
+    {
+      "area_id": 18,
+      "area_name": "South Bopal"
+    },
+    {
+      "area_id": 19,
+      "area_name": "Shilaj"
+    },
+    {
+      "area_id": 20,
+      "area_name": "Ghuma Gam"
+    },
+    {
+      "area_id": 21,
+      "area_name": "Bhadaj Circle"
+    },
+    {
+      "area_id": 22,
+      "area_name": "SP Ring Road"
+    },
+    {
+      "area_id": 23,
+      "area_name": "Narol"
+    },
+    {
+      "area_id": 24,
+      "area_name": "Vasna"
+    },
+    {
+      "area_id": 25,
+      "area_name": "Jaimangal"
+    }
+  ],
+  "tbl_category": [
+    {
+      "category_id": 1,
+      "category_name": "Electrician"
+    },
+    {
+      "category_id": 2,
+      "category_name": "A.C Cleaner"
+    },
+    {
+      "category_id": 3,
+      "category_name": "Plumbing & Pipe Repair"
+    },
+    {
+      "category_id": 4,
+      "category_name": "Carpentry & Woodwork"
+    },
+    {
+      "category_id": 5,
+      "category_name": "Appliance Repair"
+    },
+    {
+      "category_id": 6,
+      "category_name": "Home Painting & Whitewash"
+    }
+  ],
+  "tbl_workers": [
+    {
+      "worker_id": 1,
+      "worker_name": "Ramesh Patel",
+      "gender": "Male",
+      "worker_email": "ramesh@gmail.com",
+      "password": "123",
+      "worker_mobileno": "9898123456",
+      "category": 1,
+      "worker_photo": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=400&auto=format&fit=crop&q=80",
+      "about_worker": "Certified Master Electrician with 8+ years experience. Specializes in short circuits, full house re-wiring, MCB box upgrades, and inverter setups.",
+      "area_id": 1,
+      "worker_price": 1000,
+      "rating": 4.9,
+      "reviews_count": 38,
+      "experience_years": 8
+    },
+    {
+      "worker_id": 2,
+      "worker_name": "Kamlesh Soni",
+      "gender": "Male",
+      "worker_email": "kamlesh@gmail.com",
+      "password": "123",
+      "worker_mobileno": "9898123465",
+      "category": 2,
+      "worker_photo": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?w=400&auto=format&fit=crop&q=80",
+      "about_worker": "HVAC and Split/Window AC deep foam jet cleaning, gas charging, cooling troubleshooting, and outdoor condenser repairs.",
+      "area_id": 1,
+      "worker_price": 1000,
+      "rating": 4.8,
+      "reviews_count": 24,
+      "experience_years": 6
+    },
+    {
+      "worker_id": 3,
+      "worker_name": "Joy Dsouza",
+      "gender": "Male",
+      "worker_email": "joy@gmail.com",
+      "password": "123",
+      "worker_mobileno": "9898123499",
+      "category": 2,
+      "worker_photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80",
+      "about_worker": "Certified AC technician providing comprehensive duct maintenance, leak inspection, and rapid 60-minute emergency breakdown support.",
+      "area_id": 4,
+      "worker_price": 1100,
+      "rating": 4.7,
+      "reviews_count": 19,
+      "experience_years": 5
+    },
+    {
+      "worker_id": 4,
+      "worker_name": "Sunita Sharma",
+      "gender": "Female",
+      "worker_email": "sunita@gmail.com",
+      "password": "123",
+      "worker_mobileno": "9898234567",
+      "category": 1,
+      "worker_photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80",
+      "about_worker": "Licensed residential electrical engineer focusing on energy-efficient LED retrofits, smart home switches, and safety inspections.",
+      "area_id": 8,
+      "worker_price": 1200,
+      "rating": 4.9,
+      "reviews_count": 42,
+      "experience_years": 7
+    },
+    {
+      "worker_id": 5,
+      "worker_name": "Vikram Solanki",
+      "gender": "Male",
+      "worker_email": "vikram@gmail.com",
+      "password": "123",
+      "worker_mobileno": "9898345678",
+      "category": 3,
+      "worker_photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&auto=format&fit=crop&q=80",
+      "about_worker": "Expert sanitary & plumbing specialist: drain clog removal, concealed pipe leak detection, bathroom fittings, and water pump servicing.",
+      "area_id": 13,
+      "worker_price": 850,
+      "rating": 4.8,
+      "reviews_count": 31,
+      "experience_years": 9
+    },
+    {
+      "worker_id": 6,
+      "worker_name": "Rajesh Verma",
+      "gender": "Male",
+      "worker_email": "rajesh@gmail.com",
+      "password": "123",
+      "worker_mobileno": "9898456789",
+      "category": 4,
+      "worker_photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&q=80",
+      "about_worker": "Skilled furniture craftsman: modular kitchen adjustments, lock and hinge fittings, wardrobe repairs, and custom woodwork.",
+      "area_id": 17,
+      "worker_price": 950,
+      "rating": 4.9,
+      "reviews_count": 27,
+      "experience_years": 10
+    }
+  ],
+  "tbl_user": [
+    {
+      "user_id": 1,
+      "user_name": "Ananya Roy",
+      "user_email": "a@gmail.com",
+      "gender": "Female",
+      "password": "123465",
+      "address": "Flat 402, Shivalik Heights, Paldi, Ahmedabad",
+      "user_mobileno": "9898123456",
+      "created_at": "2025-01-15"
+    },
+    {
+      "user_id": 2,
+      "user_name": "Rahul Desai",
+      "user_email": "rahul@gmail.com",
+      "gender": "Male",
+      "password": "123",
+      "address": "B-12, Orchid Park, CG Road",
+      "user_mobileno": "9898765432",
+      "created_at": "2025-02-10"
+    },
+    {
+      "user_name": "Amit Sharma",
+      "user_email": "amit.sharma77@example.com",
+      "gender": "Male",
+      "password": "mypassword123",
+      "address": "Bopal, Ahmedabad",
+      "user_mobileno": "9876543210",
+      "user_id": 3,
+      "created_at": "2026-10-28"
+    },
+    {
+      "user_name": "Meet ",
+      "user_email": "mjshah2005@gmail.com",
+      "gender": "Male",
+      "password": "11251125",
+      "address": "Ahmedabad",
+      "user_mobileno": "9687011125",
+      "user_id": 4,
+      "created_at": "2026-10-28"
+    },
+    {
+      "user_name": "Meet",
+      "user_email": "meetjshah124@gmail.com",
+      "gender": "Male",
+      "password": "11251125",
+      "address": "Ahmedabad",
+      "user_mobileno": "9874563210",
+      "user_id": 5,
+      "created_at": "2026-10-28"
+    },
+    {
+      "user_name": "Meet Shah",
+      "user_email": "meetjshah.test@gmail.com",
+      "gender": "Male",
+      "password": "mypassword123",
+      "address": "Ahmedabad",
+      "user_mobileno": "9876543210",
+      "user_id": 6,
+      "created_at": "2026-10-28"
+    },
+    {
+      "user_name": "Jignesh shah",
+      "user_email": "amjpshah124@gmail.com",
+      "gender": "Male",
+      "password": "11251125",
+      "address": "Jignesh pravinbhai shah 225,Vishal Nagar Isanpur Ahmedabad-382443",
+      "user_mobileno": "09925037287",
+      "user_id": 7,
+      "created_at": "2026-10-28"
+    },
+    {
+      "user_name": "Jignesh shah",
+      "user_email": "mjshah124@gmail.com",
+      "gender": "Male",
+      "password": "11251125",
+      "address": "Jignesh pravinbhai shah 225,Vishal Nagar Isanpur Ahmedabad-382443",
+      "user_mobileno": "09925037287",
+      "user_id": 8,
+      "created_at": "2026-10-30"
+    }
+  ],
+  "tbl_booking": [
+    {
+      "booking_id": 1,
+      "booking_date": "2026-10-30",
+      "booking_details": "Main circuit breaker keeps tripping when turning on AC.",
+      "user_id": 1,
+      "worker_id": 1,
+      "booking_problem": "MCB Tripping and Neutral Wire Sparking",
+      "booking_amount": 1000,
+      "area_id": 1,
+      "status": "Confirmed",
+      "created_at": "2026-10-25"
+    },
+    {
+      "booking_id": 2,
+      "booking_date": "2026-10-28",
+      "booking_details": "Master bedroom split AC not throwing cold air, filter dirty.",
+      "user_id": 2,
+      "worker_id": 2,
+      "booking_problem": "Cooling low & jet deep wash required",
+      "booking_amount": 1000,
+      "area_id": 4,
+      "status": "Completed",
+      "created_at": "2026-10-24"
+    },
+    {
+      "user_id": 1,
+      "worker_id": 1,
+      "booking_date": "2026-11-05",
+      "booking_details": "Electric Wiring Inspection",
+      "booking_problem": "Main MCB tripping repeatedly",
+      "booking_amount": 1000,
+      "area_id": 1,
+      "booking_id": 3,
+      "status": "Confirmed",
+      "created_at": "2026-10-28"
+    },
+    {
+      "user_id": 8,
+      "worker_id": 1,
+      "booking_date": "2026-10-31",
+      "booking_details": "Service requested for Ramesh Patel",
+      "booking_problem": "General Maintenance Inspection",
+      "booking_amount": 1000,
+      "area_id": 1,
+      "booking_id": 4,
+      "status": "Confirmed",
+      "created_at": "2026-10-30"
+    },
+    {
+      "user_id": 1,
+      "worker_id": 1,
+      "booking_date": "2026-10-31",
+      "booking_details": "110 - 1st floor",
+      "booking_problem": "Gas leak",
+      "booking_amount": 1000,
+      "area_id": 1,
+      "booking_id": 5,
+      "status": "Confirmed",
+      "created_at": "2026-10-30"
+    }
+  ],
+  "tbl_payment": [
+    {
+      "payment_id": 1,
+      "user_id": 1,
+      "booking_id": 1,
+      "payment_date": "25/10/2026",
+      "payment_method": "Cash",
+      "amount": 1000,
+      "status": "Paid"
+    },
+    {
+      "payment_id": 2,
+      "user_id": 2,
+      "booking_id": 2,
+      "payment_date": "24/10/2026",
+      "payment_method": "UPI / Google Pay",
+      "amount": 1000,
+      "status": "Paid"
+    },
+    {
+      "payment_id": 3,
+      "user_id": 1,
+      "booking_id": 3,
+      "payment_date": "15/09/2026",
+      "payment_method": "Credit Card",
+      "amount": 850,
+      "status": "Paid"
+    },
+    {
+      "payment_id": 4,
+      "user_id": 1,
+      "booking_id": 3,
+      "payment_date": "28/10/2026",
+      "payment_method": "Cash on Service / Online Pay",
+      "amount": 1000,
+      "status": "Pending Verification"
+    },
+    {
+      "payment_id": 5,
+      "user_id": 8,
+      "booking_id": 4,
+      "payment_date": "30/10/2026",
+      "payment_method": "Cash on Service / Online Pay",
+      "amount": 1000,
+      "status": "Pending Verification"
+    },
+    {
+      "payment_id": 6,
+      "user_id": 1,
+      "booking_id": 5,
+      "payment_date": "30/10/2026",
+      "payment_method": "Cash on Service / Online Pay",
+      "amount": 1000,
+      "status": "Pending Verification"
+    }
+  ],
+  "tbl_feedback": [
+    {
+      "feedback_id": 1,
+      "user_id": 1,
+      "worker_id": 1,
+      "feedback_details": "Ramesh came on time within 40 minutes, identified the faulty wire immediately, and replaced it cleanly. Very professional!",
+      "feedback_date": "2026-10-26",
+      "rating": 5
+    },
+    {
+      "feedback_id": 2,
+      "user_id": 2,
+      "worker_id": 2,
+      "feedback_details": "Kamlesh did a thorough jet pump wash of both indoor and outdoor AC units. Cooling is back to ice cold. Highly recommend!",
+      "feedback_date": "2026-10-24",
+      "rating": 5
+    }
+  ],
+  "counters": {
+    "admin_id": 1,
+    "area_id": 25,
+    "category_id": 6,
+    "worker_id": 6,
+    "user_id": 8,
+    "booking_id": 5,
+    "payment_id": 6,
+    "feedback_id": 2
+  }
+}
